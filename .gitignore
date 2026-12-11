@@ -1,0 +1,36 @@
+# Images
+*.[tT][iI][fF]
+*.[tT][iI][fF][fF]
+*.[pP][nN][gG]
+*.[jJ][pP][gG]
+*.[jJ][pP][eE][gG]
+*.[bB][mM][pP]
+*.[gG][iI][fF]
+*.[wW][eE][bB][pP]
+*.[sS][vV][gG]
+*.[iI][cC][oO]
+*.[aA][vV][iI][fF]
+*.[hH][eE][iI][cC]
+*.[pP][bB][mM]
+*.[pP][gG][mM]
+*.[pP][pP][mM]
+
+# Python bytecode and Numba compilation caches
+__pycache__/
+*.[pP][yY][cCoOdD]
+*.nbc
+*.nbi
+*.pyc
+
+# Local Python dependencies and tool caches
+.venv/
+/.aoi_numba_py314/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+*.hdev
+*.csv
+*.json
+*.md
+*.txt
